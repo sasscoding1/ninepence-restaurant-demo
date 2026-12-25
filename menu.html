@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu: Ninepence (demo)</title>
+  <meta name="description" content="The full Ninepence menu with prices. Filter it by vegetarian, vegan and gluten free dishes.">
+  <!-- A made-up restaurant, so search engines are asked not to list it -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffd21f' d='M0 0h32v32H0z'/%3E%3Ctext x='16' y='25' font-family='Arial Narrow,sans-serif' font-weight='700' font-size='25' text-anchor='middle' fill='%230f1f2a'%3E9%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+  <div class="demo-note"><div class="wrap"><p>Demo site. Ninepence is a made-up restaurant.</p></div></div>
+  <header class="wrap site-head">
+    <a class="brand" href="index.html">Ninepence</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="book.html">Book a table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="wrap page-top">
+      <h1>Menu</h1>
+      <p>This is a typical January day. Fish changes with the catch, so the board in the kitchen has the last word.</p>
+      <fieldset class="filters">
+        <legend>Show</legend>
+        <button type="button" data-filter="all" aria-pressed="true">Everything</button>
+        <button type="button" data-filter="v" aria-pressed="false">Vegetarian</button>
+        <button type="button" data-filter="vg" aria-pressed="false">Vegan</button>
+        <button type="button" data-filter="gf" aria-pressed="false">Gluten free</button>
+      </fieldset>
+      <p class="count" data-count aria-live="polite">Showing 18 dishes</p>
+    </div>
+    <div class="band paper" style="padding-top:.5rem">
+      <div class="wrap">
+        <section class="menu-part">
+        <h2>To start</h2>
+        <ul class="slab">
+          <li data-diet="gf">
+            <h3>Oysters, half a dozen</h3>
+            <p>Rock oysters, shallot vinegar. <span class="diet">Gluten free</span></p>
+            <span class="ticket">£15</span>
+          </li>
+          <li data-diet="">
+            <h3>Crab on toast</h3>
+            <p>Brown meat butter, white meat, lemon.</p>
+            <span class="ticket">£12</span>
+          </li>
+          <li data-diet="">
+            <h3>Smoked cod roe</h3>
+            <p>Radishes, seaweed crackers.</p>
+            <span class="ticket">£8</span>
+          </li>
+          <li data-diet="v gf">
+            <h3>Charred leeks</h3>
+            <p>Hazelnuts, capers, soft egg. <span class="diet">Vegetarian, Gluten free</span></p>
+            <span class="ticket">£9</span>
+          </li>
+          <li data-diet="v vg gf">
+            <h3>Beetroot and blackcurrant</h3>
+            <p>Pickled walnut, dill oil. <span class="diet">Vegan, Gluten free</span></p>
+            <span class="ticket">£8</span>
+          </li>
+        </ul>
+        </section>
+        <section class="menu-part">
+        <h2>From the boats</h2>
+        <ul class="slab">
+          <li data-diet="gf">
+            <h3>Mackerel, whole</h3>
+            <p>Over charcoal, with gooseberry and mustard leaf. <span class="diet">Gluten free</span></p>
+            <span class="ticket">£14</span>
+          </li>
+          <li data-diet="">
+            <h3>Mussels</h3>
+            <p>Cider, leek and thyme, with bread.</p>
+            <span class="ticket">£16</span>
+          </li>
+          <li data-diet="gf">
+            <h3>Plaice on the bone</h3>
+            <p>Brown shrimp butter. <span class="diet">Gluten free</span></p>
+            <span class="ticket">£22</span>
+          </li>
+          <li data-diet="gf">
+            <h3>Hake for two</h3>
+            <p>On the bone, with white beans and green sauce. <span class="diet">Gluten free</span></p>
+            <span class="ticket">£38</span>
+          </li>
+        </ul>
+        </section>
+        <section class="menu-part">
+        <h2>Not fish</h2>
+        <ul class="slab">
+          <li data-diet="v vg gf">
+            <h3>Celeriac, baked in salt</h3>
+            <p>Apple, chestnut and mushroom gravy. <span class="diet">Vegan, Gluten free</span></p>
+            <span class="ticket">£17</span>
+          </li>
+          <li data-diet="v">
+            <h3>Barley and squash</h3>
+            <p>Aged cheddar, sage. <span class="diet">Vegetarian</span></p>
+            <span class="ticket">£16</span>
+          </li>
+          <li data-diet="gf">
+            <h3>Chicken leg</h3>
+            <p>Braised with lemon and olives. <span class="diet">Gluten free</span></p>
+            <span class="ticket">£19</span>
+          </li>
+        </ul>
+        </section>
+        <section class="menu-part">
+        <h2>On the side</h2>
+        <ul class="slab">
+          <li data-diet="v gf">
+            <h3>Potatoes in seaweed butter</h3>
+            <p> <span class="diet">Vegetarian, Gluten free</span></p>
+            <span class="ticket">£5</span>
+          </li>
+          <li data-diet="v vg gf">
+            <h3>Winter leaves</h3>
+            <p>Mustard dressing. <span class="diet">Vegan, Gluten free</span></p>
+            <span class="ticket">£5</span>
+          </li>
+          <li data-diet="v">
+            <h3>Bread</h3>
+            <p>Baked here, with salted butter. <span class="diet">Vegetarian</span></p>
+            <span class="ticket">£4</span>
+          </li>
+        </ul>
+        </section>
+        <section class="menu-part">
+        <h2>After</h2>
+        <ul class="slab">
+          <li data-diet="v">
+            <h3>Treacle tart</h3>
+            <p>Clotted cream. <span class="diet">Vegetarian</span></p>
+            <span class="ticket">£8</span>
+          </li>
+          <li data-diet="v vg">
+            <h3>Poached pear</h3>
+            <p>Oat cream, ginger crumb. <span class="diet">Vegan</span></p>
+            <span class="ticket">£8</span>
+          </li>
+          <li data-diet="v gf">
+            <h3>Chocolate pot</h3>
+            <p>Sea salt, olive oil. <span class="diet">Vegetarian, Gluten free</span></p>
+            <span class="ticket">£7</span>
+          </li>
+        </ul>
+        </section>
+        <p style="margin-top:2rem">Tell us about allergies when you book. Our kitchen is small and handles fish, shellfish, nuts, wheat and milk every day.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap split">
+      <div>
+        <p>Ninepence, 4 Harbour Row, Port Ellery</p>
+        <p><a href="tel:+441632960909">01632 960909</a></p>
+        <p><a href="mailto:hello@ninepence.example">hello@ninepence.example</a></p>
+      </div>
+      <div>
+        <p>A personal demo by Sheikh Abu Sufian Shoron, web developer at <a href="https://thecodude.com/">Thecodude</a>. It isn't client work.</p>
+        <p>Built with help from an AI coding assistant. The restaurant, address and phone number aren't real.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="hours.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
